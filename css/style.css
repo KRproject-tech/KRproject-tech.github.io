@@ -95,7 +95,7 @@ h2{
   text-transform: uppercase;
   letter-spacing: 2.5px;
   font-weight: 500;
-  background-image:url("../assets/Velocity_field.png");
+  background-image:url("./assets/Velocity_field.png");
   background-size: cover;
   border: none;
   border-radius: 25px;
@@ -281,7 +281,7 @@ h2{
   text-transform: uppercase;
   letter-spacing: 2.5px;
   font-weight: 500; 
-  background-image:url("../assets/XFMV-10K.jpg");
+  background-image:url("./assets/XFMV-10K.jpg");
   background-size: cover;
   border: none;
   border-radius: 25px;
